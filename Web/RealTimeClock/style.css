@@ -1,0 +1,14 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;  /* centre horizontalement */
+  align-items: center;      /* centre verticalement */
+  background-color: black;
+}
+
+#clock {
+  color: #00ff00;           /* vert */
+  font-size: 6rem;          /* taille de l'horloge */
+  font-family: monospace;   /* chiffres de même largeur */
+}
